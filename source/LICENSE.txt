@@ -1,0 +1,4 @@
+Contains information from O. Shemla and J. Behar (2019), PhysioZoo - mammalian NSR databases v1.0.0, PhysioNet, https://doi.org/10.13026/p63q-hq95 made available under the ODC Attribution License v1.0 https://opendatacommons.org/licenses/by/1-0/ .
+See ../license.html. Dog ECG and R marks, 500 Hz, source files at
+https://physionet.org/files/physiozoo/1.0.0/text_format/dog/Dog_NN/
+For 14 and 17, peaks converted from wfdb_format/dog/Dog_NN/Dog_NN.qrs using wfdb.rdann. Images, timing groups and derived measurements created for this research prototype. No disease labels supplied.
